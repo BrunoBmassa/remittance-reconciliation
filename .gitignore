@@ -1,0 +1,26 @@
+# Configuração local (caminhos reais)
+.env
+
+# Dados reais: nunca versionar
+*.csv
+*.xlsx
+*.xls
+*.txt
+!requirements.txt
+!exemplos/**
+
+# Logos embutidas da versão interna
+Logos_data.py
+logos_data.py
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
