@@ -2,6 +2,13 @@
 
 > **EN:** Python desktop tool that compares daily portfolio files and shows which contracts entered and left the base from one day to the next, keeping a cumulative history in Excel.
 
+![Batimento por CPF/CNPJ entre 5 remessas de exemplo.](docs/app.png)
+<sub>Batimento por CPF/CNPJ entre 5 remessas de exemplo.</sub>
+
+![Aba Resultados do Excel gerado: quem entrou e quem saiu da base, por cooperativa e flag.](docs/resultados.png)
+<sub>Aba Resultados do Excel gerado: quem entrou e quem saiu da base, por cooperativa e flag.</sub>
+
+
 Ferramenta desktop em Python que compara os arquivos diários de remessa de uma carteira de cobrança e mostra **quem entrou e quem saiu da base** de um dia para o outro, mantendo um histórico acumulado em Excel.
 
 Nasceu como conversão de duas macros VBA para Python, com interface gráfica, execução em segundo plano e um relatório completo que as macros não geravam.
